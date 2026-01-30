@@ -63,12 +63,20 @@ streamlit run app.py
 
 ---
 
-## Major Findings
+## Major Findings & Conclusions
 
-* Random Forest is the **best-performing model**, achieving the lowest RMSE and highest R².
-* Appliance type and time of day are the **most influential features**.
-* Categorizing time into **“Morning”, “Afternoon”, etc.** improves interpretability for users.
-* ANN performed reasonably but did not surpass Random Forest in prediction accuracy.
+* A **complete end-to-end Machine Learning pipeline** was implemented, covering data preprocessing, feature engineering, model comparison, hyperparameter tuning, explainability analysis, and a comparative Deep Learning approach.
+
+* Among all evaluated models, the **Random Forest Regressor** emerged as the **best-fit model** after hyperparameter tuning, achieving strong predictive performance (**RMSE ≈ 0.59, R² ≈ 0.76**). Its ability to capture **non-linear relationships** made it particularly effective for this structured tabular dataset.
+
+* **Explainability analysis using SHAP** revealed that **appliance type**, **outdoor temperature**, and **time-related features** are the most influential drivers of household energy consumption. These insights align well with real-world energy usage patterns, reinforcing the model’s reliability and interpretability.
+
+* A **simple Artificial Neural Network (ANN)** was developed as a benchmark Deep Learning model. While it showed stable training behavior, it **did not significantly outperform the tuned Random Forest**, highlighting that tree-based models can be more effective than deep learning for tabular data with limited complexity.
+
+* For better user experience and interpretability, **time was categorized into intuitive periods** (e.g., Morning, Afternoon, Evening, Night). This improved usability without altering the trained model.
+
+* The final **Random Forest model was deployed using a Streamlit application**, allowing users to interactively select appliance types via a dropdown and visualize predicted energy consumption. This demonstrates the project’s **practical applicability and deployment readiness** in a real-world smart energy management context.
+
 
 ---
 
